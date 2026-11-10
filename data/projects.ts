@@ -29,13 +29,13 @@ const projectList: ({ title: string; type: ProjectType; visual: string; word: st
   },
   {
     title: 'Leading the Change 2027', type: 'design', visual: 'visual-shot', word: 'change', symbol: '↗', image: '/leading-change-home.jpg', url: 'https://leadingchange.connectexecutivehub.com',
-    pt: { description: 'O site do programa executivo do Connect com a NOVA SBE, com pré-matrícula, checkout e imersão internacional em Lisboa.', detail: 'Landing page, formulários e pagamento' },
-    en: { description: 'The website for Connect’s executive program with NOVA SBE, with pre-enrollment, checkout and an international immersion in Lisbon.', detail: 'Landing page, forms and payments' },
+    pt: { description: 'No site do programa executivo do Connect com a NOVA SBE, redesenhei a home com animações, criei a página da imersão em Lisboa, a pré-matrícula com Pix e o bot de WhatsApp.', detail: 'Contribuição: design, pagamento e WhatsApp' },
+    en: { description: 'On the website for Connect’s executive program with NOVA SBE, I redesigned the home page with animations and built the Lisbon immersion page, Pix pre-enrollment and the WhatsApp bot.', detail: 'Contribution: design, payments and WhatsApp' },
   },
   {
     title: 'As Conexões Movem o Mundo', type: 'design', visual: 'visual-shot', word: 'livro', symbol: '❡', image: '/livro-connect-home.jpg', url: 'https://connect-legay.lovable.app',
-    pt: { description: 'Um convite editorial para a coautoria de um livro bilíngue, com área do coautor, contratos digitais e painel de inscrições.', detail: 'Landing editorial, área logada e administração' },
-    en: { description: 'An editorial invitation to co-author a bilingual book, with a co-author area, digital contracts and a sign-up dashboard.', detail: 'Editorial landing page, logged-in area and admin' },
+    pt: { description: 'No convite para a coautoria de um livro bilíngue, construí o pagamento dos coautores (Pix, cartão e comprovantes), os avisos por e-mail e o envio do contrato.', detail: 'Contribuição: pagamentos, notificações e contratos' },
+    en: { description: 'On the invitation to co-author a bilingual book, I built the co-author payments (Pix, card and receipts), the email notifications and contract delivery.', detail: 'Contribution: payments, notifications and contracts' },
   },
   {
     title: 'Connect Partnerships 2027', type: 'design', visual: 'visual-shot', word: 'partners', symbol: '+', image: '/connect-partnerships-home.jpg', url: 'https://relacional.connectexecutivehub.com',
