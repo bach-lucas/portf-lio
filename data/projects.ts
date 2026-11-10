@@ -19,13 +19,13 @@ const formatIndex = (value: number) => String(value).padStart(2, '0')
 const projectList: ({ title: string; type: ProjectType; visual: string; word: string; symbol: string; image?: string; url?: string } & Record<Locale, ProjectText>)[] = [
   {
     title: 'Connect Executive Hub', type: 'code', visual: 'visual-shot', word: 'connect', symbol: '◎', image: '/connect-hub-home.jpg', url: 'https://connectexecutivehub.com',
-    pt: { description: 'A plataforma de uma confraria de executivos, com membership, jornada, marketplace, área de membros e dezenas de páginas de eventos.', detail: 'Plataforma completa, painel administrativo e automações' },
-    en: { description: 'The platform of an executive community, with membership, member journey, marketplace, members area and dozens of event pages.', detail: 'Full platform, admin panel and automations' },
+    pt: { description: 'Na plataforma de uma confraria de executivos, criei as campanhas de e-mail e WhatsApp, o bot de RSVP no WhatsApp e a gestão de administradores com log de auditoria.', detail: 'Contribuição: automações, integrações e segurança' },
+    en: { description: 'On an executive community’s platform, I built the email and WhatsApp campaigns, the WhatsApp RSVP bot and admin management with an audit log.', detail: 'Contribution: automations, integrations and security' },
   },
   {
     title: 'CRM Connect', type: 'code', visual: 'visual-shot', word: 'crm', symbol: '◇', image: '/connect-crm-login.jpg',
-    pt: { description: 'Um CRM sob medida para centralizar leads, eventos, funil de membros e tarefas da equipe, sem cadastros duplicados.', detail: 'Sistema interno, regras de negócio e segurança de dados' },
-    en: { description: 'A custom CRM that brings together leads, events, the membership funnel and team tasks, with no duplicate records.', detail: 'Internal system, business rules and data security' },
+    pt: { description: 'Em um CRM interno feito em equipe, cuidei da segurança (RLS e endpoints públicos), da sincronização com o HubSpot e do login com Google por convite.', detail: 'Contribuição: segurança, integrações e acesso' },
+    en: { description: 'On an internal CRM built as a team, I handled security (RLS and public endpoints), the HubSpot sync and invite-only Google sign-in.', detail: 'Contribution: security, integrations and access' },
   },
   {
     title: 'Leading the Change 2027', type: 'design', visual: 'visual-shot', word: 'change', symbol: '↗', image: '/leading-change-home.jpg', url: 'https://leadingchange.connectexecutivehub.com',
@@ -39,8 +39,8 @@ const projectList: ({ title: string; type: ProjectType; visual: string; word: st
   },
   {
     title: 'Connect Partnerships 2027', type: 'design', visual: 'visual-shot', word: 'partners', symbol: '+', image: '/connect-partnerships-home.jpg', url: 'https://relacional.connectexecutivehub.com',
-    pt: { description: 'Uma proposta digital de patrocínio que apresenta formatos de parceria, valores e a jornada das marcas no ecossistema Connect.', detail: 'Narrativa visual, cena 3D e captação de leads' },
-    en: { description: 'A digital sponsorship proposal presenting partnership formats, pricing and the brand journey within the Connect ecosystem.', detail: 'Visual storytelling, 3D scene and lead capture' },
+    pt: { description: 'Em uma proposta digital de patrocínio, reorganizei a home e a jornada em componentes, criei as cenas 3D e protegi a captação de leads.', detail: 'Cenas 3D, arquitetura do front e segurança dos leads' },
+    en: { description: 'On a digital sponsorship proposal, I restructured the home and journey pages into components, built the 3D scenes and secured lead capture.', detail: '3D scenes, front-end architecture and lead security' },
   },
   {
     title: 'Opus Nexus', type: 'code', visual: 'visual-shot', word: 'nexus', symbol: '✦', image: '/opus-nexus-bot.jpg', url: 'https://opus-nexus-mu.vercel.app',
