@@ -38,9 +38,24 @@ const projectList: ({ title: string; type: ProjectType; visual: string; word: st
     en: { description: 'On the invitation to co-author a bilingual book, I built the co-author payments (Pix, card and receipts), the email notifications and contract delivery.', detail: 'Contribution: payments, notifications and contracts' },
   },
   {
+    title: 'Livro Connect Premium', type: 'code', visual: 'visual-shot', word: 'premium', symbol: '✧', image: '/livro-premium-home.jpg', url: 'https://connectbookpro.connectexecutivehub.com',
+    pt: { description: 'Na trilha premium do livro, cada coautor monta a própria página conversando com um agente de IA. Criei o agente, os 3 modelos com paletas acessíveis, a aba de animações, a publicação com confirmação, o login com Google e a home com o livro em 3D.', detail: 'Contribuição: agente de IA, modelos e animações' },
+    en: { description: 'On the book’s premium track, each co-author builds their own page by chatting with an AI agent. I built the agent, the 3 templates with accessible palettes, the animations tab, confirmed publishing, Google sign-in and the home page with a 3D book.', detail: 'Contribution: AI agent, templates and animations' },
+  },
+  {
     title: 'Connect Partnerships 2027', type: 'design', visual: 'visual-shot', word: 'partners', symbol: '+', image: '/connect-partnerships-home.jpg', url: 'https://relacional.connectexecutivehub.com',
     pt: { description: 'Em uma proposta digital de patrocínio, reorganizei a home e a jornada em componentes, criei as cenas 3D e protegi a captação de leads.', detail: 'Cenas 3D, arquitetura do front e segurança dos leads' },
     en: { description: 'On a digital sponsorship proposal, I restructured the home and journey pages into components, built the 3D scenes and secured lead capture.', detail: '3D scenes, front-end architecture and lead security' },
+  },
+  {
+    title: 'Futurefy 2026', type: 'design', visual: 'visual-shot', word: 'futuro', symbol: '◍', image: '/futurefy-home.jpg', url: 'https://futurefy.vercel.app',
+    pt: { description: 'Transformei a palestra “O Futuro Não É Linear” em um site de apresentação: 37 slides com entradas animadas, céu de estrelas ao fundo, tela cheia e navegação por teclado e toque.', detail: 'Apresentação web e animações' },
+    en: { description: 'I turned the talk “The Future Is Not Linear” into a presentation website: 37 slides with animated entrances, a starry background, full screen and keyboard and touch navigation.', detail: 'Web presentation and animations' },
+  },
+  {
+    title: 'Casa Takaqui', type: 'design', visual: 'visual-shot', word: 'casa', symbol: '⌂', image: '/casa-takaqui-home.jpg', url: 'https://slides-arquitetura-gabi-dotto.vercel.app',
+    pt: { description: 'Para o projeto residencial de uma arquiteta em Belém, fiz uma apresentação web de 24 slides. Ela tem a casa girando em 3D, o estudo solar animado, plantas e cortes recortados das pranchas e o percurso em vídeo. O modelo do SketchUp foi preparado no Blender com scripts em Python.', detail: 'Blender, Python e apresentação web' },
+    en: { title: 'Takaqui House', description: 'For an architect’s residential project in Belém, Brazil, I made a 24-slide web presentation. It has the house spinning in 3D, an animated sun study, plans and sections cut from the drawing sheets and a video walkthrough. The SketchUp model was prepared in Blender with Python scripts.', detail: 'Blender, Python and web presentation' },
   },
   {
     title: 'Opus Nexus', type: 'code', visual: 'visual-shot', word: 'nexus', symbol: '✦', image: '/opus-nexus-bot.jpg', url: 'https://opus-nexus-mu.vercel.app',
